@@ -1,5 +1,7 @@
 # Kaleidoscope Cookery: Colombia — NeoForge 1.21.1
 
+> 版权：Copyright (C) 2026 adeahejshshsh　|　许可证：GPL-3.0-only
+
 Kaleidoscope Cookery 的哥伦比亚料理附属，从 Forge 1.20.1 移植到 **NeoForge 1.21.1**。
 
 - modid：`kaleidoscope_colombia`
