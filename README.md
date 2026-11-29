@@ -126,4 +126,4 @@ Kaleidoscope Cookery 的哥伦比亚料理附属，从 Forge 1.20.1 移植到 **
 ## 许可
 
 本项目以 **GNU General Public License v3.0**（`GPL-3.0-only`）发布，完整文本见 [LICENSE](LICENSE)。
-Copyright (C) 2026 Juju_16_, adeahejshshsh。
+Copyright (C) 2026 adeahejshshsh。

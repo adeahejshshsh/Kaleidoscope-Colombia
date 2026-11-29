@@ -1,6 +1,6 @@
 /*
  * Kaleidoscope Colombia - NeoForge 1.21.1 port
- * Copyright (C) 2026 Juju_16_, adeahejshshsh
+ * Copyright (C) 2026 adeahejshshsh
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU General Public License as published by
