@@ -86,3 +86,8 @@ src/main/java/com/adeahejshshsh/kaleidoscopecolombia/
 - 新增作物方块战利品表（1.20.1 缺失，破坏不掉种子）。
 - 清理模板残留代码与仓库杂物。
 - `queso` 可堆叠（原版 `stacksTo(1)` 属于误设）。
+
+## 许可
+
+本项目以 **GNU General Public License v3.0**（`GPL-3.0-only`）发布，完整文本见 [LICENSE](LICENSE)。
+Copyright (C) 2026 Juju_16_, adeahejshshsh。

@@ -79,3 +79,8 @@ RECIPE_SERIALIZERS.register("squeezing", SqueezingRecipeSerializer::new);
 | 自定义配方实际加载 | 服务端日志：`Kaleidoscope Colombia loaded 1 squeezing recipe(s) and 1 harvesting recipe(s)` |
 | 注册表 | 服务端日志确认模组加载为 `Kaleidoscope Cookery: Colombia 1.0.0 (kaleidoscope_colombia)` |
 | JEI / Jade | 仅编译期校验（API 由真实 jar 提供）；无图形环境，未做客户端内可视化验证 |
+
+## 许可
+
+移植版以 **GPL-3.0-only** 发布（`kaleidoscope-colombia-1.21.1/LICENSE`），`neoforge.mods.toml` 与 CurseForge 文案已同步。
+Copyright (C) 2026 Juju_16_, adeahejshshsh。

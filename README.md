@@ -88,3 +88,8 @@
 
 - 原作者：Juju_16_（[Kaleidoscope-Colombia](https://github.com/Juju-16/Kaleidoscope-Colombia)）
 - 主模组：[Kaleidoscope Cookery](https://github.com/KaleidoscopeMods/KaleidoscopeCookery)
+
+## 许可
+
+本项目以 **GNU General Public License v3.0**（`GPL-3.0-only`）发布，完整文本见仓库根目录的 [LICENSE](LICENSE)。
+Copyright (C) 2026 Juju_16_, adeahejshshsh。
