@@ -82,5 +82,5 @@ RECIPE_SERIALIZERS.register("squeezing", SqueezingRecipeSerializer::new);
 
 ## 许可
 
-移植版以 **GPL-3.0-only** 发布（`kaleidoscope-colombia-1.21.1/LICENSE`），`neoforge.mods.toml` 与 CurseForge 文案已同步。
+移植版以 **GPL-3.0-only** 发布（`LICENSE`），`neoforge.mods.toml` 与 CurseForge 文案已同步。
 Copyright (C) 2026 Juju_16_, adeahejshshsh。
