@@ -85,7 +85,6 @@ Kaleidoscope Cookery 的哥伦比亚料理附属，从 Forge 1.20.1 移植到 **
 │       └── jade/                     Jade 插件与作物状态显示
 ├── src/main/resources/               资源与数据包（assets、data、neoforge.mods.toml）
 ├── docs/                             移植记录、NeoForge 文档摘录、JEI/Jade API 笔记
-├── releases/                         构建产物与 SHA256
 └── LICENSE                           GPL-3.0 全文
 ```
 
