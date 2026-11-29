@@ -1,0 +1,20 @@
+{
+  "item.kaleidoscope_colombia.bunuelo": "Buñuelo",
+  "item.kaleidoscope_colombia.limon": "Limón",
+  "item.kaleidoscope_colombia.limon_cortado": "Limón cortado",
+  "item.kaleidoscope_colombia.semillas_de_limon": "Semillas de limón",
+  "item.kaleidoscope_colombia.exprimidor_de_limones": "Exprimidor de limones",
+  "item.kaleidoscope_colombia.jugo_de_limon": "Jugo de limón",
+  "item.kaleidoscope_colombia.queso": "Queso",
+  "item.kaleidoscope_colombia.bunuelo_crudo": "Buñuelo crudo",
+  "block.kaleidoscope_colombia.limon_crop": "Planta de limón",
+  "itemGroup.kaleidoscope_colombia.colombia_tab": "Kaleidoscope: Colombia",
+  "jei.kaleidoscope_colombia.squeezing": "Exprimido",
+  "jei.kaleidoscope_colombia.harvesting": "Cosecha",
+  "jei.kaleidoscope_colombia.squeezing.time": "Tiempo de exprimido: %s ticks",
+  "jei.kaleidoscope_colombia.harvesting.min_age": "Requiere etapa de crecimiento %s",
+  "jade.kaleidoscope_colombia.crop.age": "Crecimiento: %s / %s",
+  "jade.kaleidoscope_colombia.crop.fruit": "Fruto: %s",
+  "jade.kaleidoscope_colombia.yes": "Sí",
+  "jade.kaleidoscope_colombia.no": "No"
+}

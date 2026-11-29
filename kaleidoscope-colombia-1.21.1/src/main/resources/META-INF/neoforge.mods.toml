@@ -1,0 +1,46 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "All Rights Reserved"
+
+[[mods]]
+modId = "kaleidoscope_colombia"
+version = "1.0.0"
+displayName = "Kaleidoscope Cookery: Colombia"
+authors = "Juju_16_, adeahejshshsh"
+description = '''Colombian cuisine addon for Kaleidoscope Cookery, ported to NeoForge 1.21.1.
+Adds lemons, lemon crops, a lemon squeezer and Colombian fritters, plus two data-driven recipe types: squeezing and harvesting.'''
+
+[[dependencies.kaleidoscope_colombia]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1.0,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.kaleidoscope_colombia]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1,1.21.2)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.kaleidoscope_colombia]]
+modId = "kaleidoscope_cookery"
+type = "required"
+versionRange = "[1.6.0,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.kaleidoscope_colombia]]
+modId = "jei"
+type = "optional"
+versionRange = "[19,)"
+ordering = "AFTER"
+side = "CLIENT"
+
+[[dependencies.kaleidoscope_colombia]]
+modId = "jade"
+type = "optional"
+versionRange = "[15,)"
+ordering = "AFTER"
+side = "BOTH"

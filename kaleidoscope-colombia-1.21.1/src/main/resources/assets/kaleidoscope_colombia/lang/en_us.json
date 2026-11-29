@@ -1,0 +1,20 @@
+{
+  "item.kaleidoscope_colombia.bunuelo": "Fritter",
+  "item.kaleidoscope_colombia.limon": "Lemon",
+  "item.kaleidoscope_colombia.limon_cortado": "Cut lemon",
+  "item.kaleidoscope_colombia.semillas_de_limon": "Lemon seeds",
+  "item.kaleidoscope_colombia.exprimidor_de_limones": "Lemon squeezer",
+  "item.kaleidoscope_colombia.jugo_de_limon": "Lemon juice",
+  "item.kaleidoscope_colombia.queso": "Cheese",
+  "item.kaleidoscope_colombia.bunuelo_crudo": "Raw fritter",
+  "block.kaleidoscope_colombia.limon_crop": "Lemon plant",
+  "itemGroup.kaleidoscope_colombia.colombia_tab": "Kaleidoscope: Colombia",
+  "jei.kaleidoscope_colombia.squeezing": "Squeezing",
+  "jei.kaleidoscope_colombia.harvesting": "Harvesting",
+  "jei.kaleidoscope_colombia.squeezing.time": "Squeezing time: %s ticks",
+  "jei.kaleidoscope_colombia.harvesting.min_age": "Requires growth stage %s",
+  "jade.kaleidoscope_colombia.crop.age": "Growth: %s / %s",
+  "jade.kaleidoscope_colombia.crop.fruit": "Fruit: %s",
+  "jade.kaleidoscope_colombia.yes": "Yes",
+  "jade.kaleidoscope_colombia.no": "No"
+}

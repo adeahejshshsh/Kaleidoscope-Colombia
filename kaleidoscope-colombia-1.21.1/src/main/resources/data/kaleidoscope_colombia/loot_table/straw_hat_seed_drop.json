@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "rolls": 1.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "kaleidoscope_colombia:semillas_de_limon",
+          "conditions": [
+            {
+              "chance": 0.125,
+              "condition": "minecraft:random_chance"
+            },
+            {
+              "condition": "kaleidoscope_cookery:advance_block_match_tool",
+              "predicate": {
+                "items": "#kaleidoscope_cookery:straw_hat"
+              },
+              "slot": "head"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "random_sequence": "kaleidoscope_colombia:straw_hat_seed_drop"
+}

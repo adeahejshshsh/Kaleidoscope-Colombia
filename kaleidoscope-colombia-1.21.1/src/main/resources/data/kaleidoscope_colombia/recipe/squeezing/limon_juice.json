@@ -1,0 +1,12 @@
+{
+  "type": "kaleidoscope_colombia:squeezing",
+  "ingredient": {
+    "item": "kaleidoscope_colombia:limon_cortado"
+  },
+  "result": {
+    "id": "kaleidoscope_colombia:jugo_de_limon",
+    "count": 1
+  },
+  "time": 20,
+  "sound": "kaleidoscope_colombia:exprimir_limon"
+}

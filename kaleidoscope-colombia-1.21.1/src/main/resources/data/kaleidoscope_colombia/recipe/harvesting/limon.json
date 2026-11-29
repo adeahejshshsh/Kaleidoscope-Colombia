@@ -1,0 +1,12 @@
+{
+  "type": "kaleidoscope_colombia:harvesting",
+  "block": "kaleidoscope_colombia:limon_crop",
+  "min_age": 7,
+  "results": [
+    {
+      "id": "kaleidoscope_colombia:limon",
+      "count": 8
+    }
+  ],
+  "sound": "minecraft:block.sweet_berry_bush.pick_berries"
+}
