@@ -1,17 +1,5 @@
 # Kaleidoscope Cookery: Colombia — NeoForge 1.21.1
 
-> 版权：Copyright (C) 2026 adeahejshshsh　|　许可证：GPL-3.0-only
-
-Kaleidoscope Cookery 的哥伦比亚料理附属，从 Forge 1.20.1 移植到 **NeoForge 1.21.1**。
-
-- modid：`kaleidoscope_colombia`
-- 包名：`com.adeahejshshsh.kaleidoscopecolombia`
-- 版本：1.0.0
-- 依赖：Kaleidoscope Cookery `1.6.0-neoforge+mc1.21.1`（必需）、JEI 19.x（可选）、Jade 15.x（可选）
-- 环境：Minecraft 1.21.1 / NeoForge 21.1.x / Java 21
-
-移植时把原来写死在代码里的「榨汁」和「采收」改成了**两个真正注册的配方类型**：榨汁时长、采收掉落全部由数据包决定，整合包作者可以直接改 JSON。
-
 ## 内容
 
 | 类型 | ID |
@@ -121,7 +109,6 @@ Kaleidoscope Cookery 的哥伦比亚料理附属，从 Forge 1.20.1 移植到 **
 
 - **原作者**：Juju_16_ —— 1.20.1 原版 [Kaleidoscope-Colombia](https://github.com/Juju-16/Kaleidoscope-Colombia)
 - **主模组**：[Kaleidoscope Cookery](https://github.com/KaleidoscopeMods/KaleidoscopeCookery) 作者 ysbbbbbb、tartaric_acid、Azumic
-- **1.21.1 移植与配方系统重写**：adeahejshshsh
 
 ## 许可
 
